@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article — Knowledge Hub</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <a class="brand" href="index.html"><span class="brand-mark">K</span><span><strong>Knowledge</strong><small>HUB · THE FREE ENCYCLOPEDIA</small></span></a>
+    <form class="search" id="searchForm" role="search"><input id="searchInput" type="search" placeholder="Search Knowledge Hub" aria-label="Search articles"><button type="submit">Search</button></form>
+    <nav class="top-links"><a href="index.html#about">About</a><a href="index.html#contribute">Contribute</a></nav>
+  </header>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar"><div class="side-heading">Explore</div><a class="side-link" href="index.html">⌂ &nbsp; Main page</a><a class="side-link" href="index.html#featured">✦ &nbsp; Featured articles</a><a class="side-link" href="index.html#categories">▦ &nbsp; Categories</a><a class="side-link" href="index.html#recent">◷ &nbsp; All articles</a><div class="sidebar-note">A learning project inspired by online encyclopedias.</div></aside>
+    <main class="main-content article-main">
+      <a class="back-link" href="index.html">← Back to main page</a>
+      <div id="articleContent"></div>
+      <footer><span>Knowledge Hub</span><span>Built for learning · Content is for demonstration</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Knowledge Hub — a simple community encyclopedia demo.">
+  <title>Knowledge Hub — The Free Encyclopedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <a class="brand" href="index.html" aria-label="Knowledge Hub home">
+      <span class="brand-mark">K</span>
+      <span><strong>Knowledge</strong><small>HUB · THE FREE ENCYCLOPEDIA</small></span>
+    </a>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Search Knowledge Hub" autocomplete="off" aria-label="Search articles">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="top-links"><a href="#about">About</a><a href="#contribute">Contribute</a></nav>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-heading">Explore</div>
+      <a class="side-link active" href="index.html">⌂ &nbsp; Main page</a>
+      <a class="side-link" href="#featured">✦ &nbsp; Featured articles</a>
+      <a class="side-link" href="#categories">▦ &nbsp; Categories</a>
+      <a class="side-link" href="#recent">◷ &nbsp; Recent articles</a>
+      <div class="side-heading space-top">Community</div>
+      <a class="side-link" href="#about">About Knowledge Hub</a>
+      <a class="side-link" href="#contribute">How to contribute</a>
+      <div class="sidebar-note">A learning project inspired by online encyclopedias.</div>
+    </aside>
+
+    <main class="main-content">
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">WELCOME TO KNOWLEDGE HUB</p>
+          <h1>The free encyclopedia<br><em>for curious minds.</em></h1>
+          <p class="welcome-copy">Discover clear, useful introductions to technology, science, history, geography and more.</p>
+          <a class="primary-link" href="#featured">Explore articles <span>→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="book">K<span>✦</span></div>
+          <span class="float-chip chip-one">SCIENCE</span><span class="float-chip chip-two">IDEAS</span>
+          <span class="float-chip chip-three">HISTORY</span>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="Site overview">
+        <div><strong id="articleCount">8</strong><span>Starter articles</span></div>
+        <div><strong>5</strong><span>Knowledge topics</span></div>
+        <div><strong>∞</strong><span>Things to learn</span></div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-heading"><div><p class="eyebrow">START EXPLORING</p><h2>Featured articles</h2></div><span class="section-caption">A few ideas worth knowing</span></div>
+        <div class="article-grid" id="articleGrid"></div>
+      </section>
+
+      <section class="section categories-section" id="categories">
+        <div class="section-heading"><div><p class="eyebrow">BROWSE BY SUBJECT</p><h2>Explore categories</h2></div></div>
+        <div class="category-grid">
+          <button class="category-card" data-category="Technology"><span>⌘</span><strong>Technology</strong><small>Computers, software and innovation</small></button>
+          <button class="category-card" data-category="Science"><span>⚛</span><strong>Science</strong><small>Discoveries and the natural world</small></button>
+          <button class="category-card" data-category="History"><span>◷</span><strong>History</strong><small>People, events and civilizations</small></button>
+          <button class="category-card" data-category="Geography"><span>◎</span><strong>Geography</strong><small>Earth, places and environments</small></button>
+          <button class="category-card" data-category="Mathematics"><span>∑</span><strong>Mathematics</strong><small>Numbers, patterns and logic</small></button>
+        </div>
+      </section>
+
+      <section class="section recent-section" id="recent">
+        <div class="section-heading"><div><p class="eyebrow">KEEP LEARNING</p><h2>All articles</h2></div><button class="text-button" id="showAll">Show all →</button></div>
+        <div class="article-list" id="articleList"></div>
+      </section>
+
+      <section class="bottom-panels">
+        <div id="about"><span class="panel-icon">✦</span><h3>About Knowledge Hub</h3><p>Knowledge Hub is a sample encyclopedia website created for learning web development. Its layout takes inspiration from public knowledge websites.</p></div>
+        <div id="contribute"><span class="panel-icon">＋</span><h3>Want to contribute?</h3><p>This demo uses a small set of example articles. You can add more entries by editing the <code>articles</code> array in <code>script.js</code>.</p></div>
+      </section>
+      <footer><span>Knowledge Hub</span><span>Built for learning · Content is for demonstration</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
